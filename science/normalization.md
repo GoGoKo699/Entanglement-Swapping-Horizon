@@ -2,7 +2,7 @@
 
 A local filter can improve a conditional state by making the successful outcome rare. To keep track of that trade, first remove the scalar from each invertible filter. The spin flip then gives a lower bound on the trace left by the filters. The bound determines both the best Bell form and whether finite filters can produce it.
 
-We use [the chain model](model.md) and temporarily omit the link index. The single-pair ingredients are Wootters' concurrence and the local filtering theory of Verstraete, Dehaene and De Moor. See the [source comparison](../references/RELATED_WORK.md). We give the details needed when a link has zero eigenvalues.
+We use [the chain model](model.md) and temporarily omit the link index. We use Wootters' concurrence, the local filtering theory of Verstraete, Dehaene and De Moor, and the finite normalization criterion of Cen and coauthors. See the [source comparison](../references/RELATED_WORK.md). We give the details needed when a link has zero eigenvalues.
 
 ## Spin flip and the trace bound
 

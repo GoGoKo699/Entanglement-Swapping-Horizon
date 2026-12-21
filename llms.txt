@@ -1,0 +1,19 @@
+# Entanglement swapping horizon
+
+> Exact conditional concurrence, its attainability and the success cost of approaching it for finite lines of independent two-qubit pairs.
+
+## Questions and evidence
+
+- [Main result](README.md) gives the criterion and the two rank-three sources.
+- [Scientific guide](science/README.md) includes the unital channel consequence.
+- [Experiment](science/model.md) fixes endpoint access, record refinement and normalized Choi factors.
+- [Single link](science/normalization.md) gives the trace infimum and spin-flip rank test.
+- [Converse](science/converse.md) bounds determinant growth and spatial volumes.
+- [Attainment](science/attainment.md) constructs the optimal limit and bounds mean concurrence.
+- [Probability](science/probability.md) proves the power law for a fixed chain and a positive optimum.
+- [Examples](science/examples.md) exhibits equal spectra and different horizons, then a change of exponent upon reordering.
+- [Sources](references/RELATED_WORK.md) and [bibliography](references/references.bib) distinguish inherited results and chain claims.
+- [Checks](verification/README.md) explain exact and numerical evidence.
+- [Learning bridge](learning/README.md) and [milestones](learning/MILESTONES.md) connect the textbook conventions to the proofs.
+
+Distinguish links from stations, survival from a positive limiting amount, the conditional supremum from a maximum and the fixed-chain probability law from a rate as distance grows. Count failures when discussing mean concurrence.
