@@ -27,8 +27,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: 'de9f577a7707745b20b11e1c64cfd0c7fc481910'
-      PROOF_PAGE: 'science/converse.md'
+      CAPTURE_REVISION: '529a71be82776c04d74f089552896de25b859e1a'
+      PROOF_PAGE: 'science/probability.md'
     steps:
       - name: Check out validation helper source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
